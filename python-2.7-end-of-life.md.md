@@ -9,8 +9,8 @@ Python 2.7 causes lots of bugs due to end of life. But many scripts in kali (and
 Common errors:
 
 ```shell
-kali:~$ ImportError: No module named <Package Name>
-kali:~$ pip: command not found error
+ImportError: No module named <Package Name>
+pip: command not found error
 ```
 
 * [BeEF unable to load extensions](beef.md)
