@@ -16,4 +16,3 @@ pip: command not found error
 * [ImportError on NetfilterQueue](netfilterqueue.md)
 * [ImportError on Scapy](scapy.md)
 * [BeEF unable to load extensions](beef.md)
-* [BeEF unable to load extensions](beef.md)
