@@ -1,4 +1,4 @@
 Just some helpful notes:
 
-* [pentesting-lab.md]
-* [python-2.7-end-of-life-problems.md]
+* [Pentesting lab](pentesting-lab.md)
+* [Encountered Python 2.7 end of life problems](python-2.7-end-of-life.md)
