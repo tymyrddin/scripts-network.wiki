@@ -1,0 +1,14 @@
+# Encountered Python 2.7 end of life problems
+
+```shell
+Python 2.7 will reach the end of its life on January 1st, 2020. Please upgrade your Python as Python 2.7 won’t be maintained after that date. A future version of pip will drop support for Python 2.7.
+```
+
+Python 2.7 causes lots of bugs due to end of life. But many scripts in kali (and elsewhere) are still in 2.7.
+
+Common errors:
+
+```shell
+kali:~$ ImportError: No module named <Package Name>
+kali:~$ pip: command not found error
+```
