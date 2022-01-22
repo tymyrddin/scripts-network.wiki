@@ -1,6 +1,6 @@
 # Virtual environments
 
-Use any you like. `venv + pip` come pre-installed with most versions of Python, are the most popular tools for managing virtual environments and packages, and are simple to use. Alternatives that are better at figuring out dependencies are `pipenv` and `poetry`.
+Use any you like. `venv+pip` come pre-installed with most versions of Python, are the most popular tools for managing virtual environments and packages, and are simple to use. Alternatives that are better at figuring out dependencies are `pipenv` and `poetry`.
 
 ## venv
 
