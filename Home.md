@@ -4,7 +4,7 @@ Just some helpful notes for getting things to work:
 * [Set up a small pentesting lab](pentesting-lab.md)
 * [Virtual environments](virtual-envs.md)
 * [IDE](ide.md)
-* [test links](test-links.md)
+* [Test links](test-links.md)
 
 ## Lab troubleshooting
 * [Undesired HTTPS redirects](https-browser.md)
