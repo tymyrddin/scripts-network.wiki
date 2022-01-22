@@ -1,7 +1,9 @@
 Just some helpful notes for getting things to work:
 
-## Lab troubleshooting
+## Setting up test lab
 * [Set up a small pentesting lab](pentesting-lab.md)
+
+## Lab troubleshooting
 * [Undesired HTTPS redirects](https-browser.md)
 
 ## Python troubleshooting
