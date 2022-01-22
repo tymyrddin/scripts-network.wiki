@@ -5,6 +5,7 @@ Just some helpful notes for getting things to work:
 * [Virtual environments](virtual-envs.md)
 * [IDE](ide.md)
 * [Test links](test-links.md)
+* [Regex](regex.md)
 
 ## Lab troubleshooting
 * [Undesired HTTPS redirects](https-browser.md)
