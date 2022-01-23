@@ -8,6 +8,7 @@ Just some helpful notes for getting things to work:
 * [Regex](regex.md)
 
 ## Lab troubleshooting
+* [Bettercap sslstrip](bettercap.md)
 * [Undesired HTTPS redirects](https-browser.md)
 
 ## Python troubleshooting
