@@ -2,6 +2,10 @@
 
 Being sent to the `https` version of a site is a major annoyance in local development when coding in a non-secure environment is required. This can happen for various reasons. 
 
+* Site is cached
+* When spoofing, user on target machine is logged into the site
+* Browser forces https
+
 The automatic redirect to `https` in browsers can be fixed, as long as the site is not using `HSTS`. In general, check that:
 
 * Extensions like "https everywhere" are turned off.
