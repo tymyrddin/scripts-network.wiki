@@ -39,3 +39,9 @@ If still not works, set:
 ```
 browser.fixup.fallback-to-https False
 ```
+
+Maybe even:
+
+```
+browser.urlbar.autoFill False
+```
