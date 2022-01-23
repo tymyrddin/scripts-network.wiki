@@ -10,6 +10,7 @@ Just some helpful notes for getting things to work:
 ## Lab troubleshooting
 * [Bettercap sslstrip](bettercap.md)
 * [Undesired HTTPS redirects](https-browser.md)
+* [Correctly configured HSTS](hsts.md)
 
 ## Python troubleshooting
 * [Encountered Python 2.7 end of life problems](python-2.7-end-of-life.md)
