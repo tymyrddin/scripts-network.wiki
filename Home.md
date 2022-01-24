@@ -1,19 +1,19 @@
 Just some helpful notes for getting things to work:
 
 ## Setting up test lab
-* [Set up a small pentesting lab](pentesting-lab.md)
-* [Virtual environments](virtual-envs.md)
-* [IDE](ide.md)
-* [Test links](test-links.md)
-* [Regex](regex.md)
+* [Set up a small pentesting lab](pentesting-lab)
+* [Virtual environments](virtual-envs)
+* [IDE](ide)
+* [Test links](test-links)
+* [Regex](regex)
 
 ## Lab troubleshooting
-* [Bettercap sslstrip](bettercap.md)
-* [Undesired HTTPS redirects](https-browser.md)
-* [Correctly configured HSTS](hsts.md)
+* [Bettercap sslstrip](bettercap)
+* [Undesired HTTPS redirects](https-browser)
+* [Correctly configured HSTS](hsts)
 
 ## Python troubleshooting
-* [Encountered Python 2.7 end of life problems](python-2.7-end-of-life.md)
-* [ImportError on NetfilterQueue](netfilterqueue.md)
-* [ImportError on Scapy](scapy.md)
-* [BeEF unable to load extensions](beef.md)
+* [Encountered Python 2.7 end of life problems](python-2.7-end-of-life)
+* [ImportError on NetfilterQueue](netfilterqueue)
+* [ImportError on Scapy](scapy)
+* [BeEF unable to load extensions](beef)

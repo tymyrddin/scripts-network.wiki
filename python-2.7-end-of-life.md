@@ -13,6 +13,6 @@ ImportError: No module named <Package Name>
 pip: command not found error
 ```
 
-* [ImportError on NetfilterQueue](netfilterqueue.md)
-* [ImportError on Scapy](scapy.md)
-* [BeEF unable to load extensions](beef.md)
+* [ImportError on NetfilterQueue](netfilterqueue)
+* [ImportError on Scapy](scapy)
+* [BeEF unable to load extensions](beef)

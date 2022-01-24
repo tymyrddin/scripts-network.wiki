@@ -6,7 +6,7 @@ Being sent to the `https` version of a site is a major annoyance in local develo
 * When spoofing, user on target machine is logged into the site
 * Browser forces https
 
-The automatic redirect to `https` in browsers can be fixed, as long as the site is not [correctly configured for HSTS](hsts.md). In general, check that:
+The automatic redirect to `https` in browsers can be fixed, as long as the site is not [correctly configured for HSTS](hsts). In general, check that:
 
 * Extensions like "https everywhere" are turned off.
 * Cache is cleared.
