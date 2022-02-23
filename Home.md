@@ -4,8 +4,6 @@ Just some helpful notes for getting things to work:
 * [Set up a small pentesting lab](pentesting-lab)
 * [Virtual environments](virtual-envs)
 * [IDE](ide)
-* [Test links](test-links)
-* [Regex](regex)
 
 ## Lab troubleshooting
 * [Bettercap sslstrip](bettercap)
@@ -17,3 +15,7 @@ Just some helpful notes for getting things to work:
 * [ImportError on NetfilterQueue](netfilterqueue)
 * [ImportError on Scapy](scapy)
 * [BeEF unable to load extensions](beef)
+
+## Possibly reuseful links
+* [Login test links](test-links)
+* [Regex](regex)
